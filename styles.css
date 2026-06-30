@@ -1,0 +1,209 @@
+/*
+File: styles.css
+Priscila Machado, UMass Lowell Computer Science
+Copyright (c) 2026 by Priscila Machado. All rights reserved.
+Created: Jun, 29th, 2026. Hw5
+Description: Styles the Scrabble game.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap');
+
+body {
+
+    font-family: 'Lato', sans-serif;
+    background: #fdf6f0;
+    color: #5c3d4e;
+    margin: 20px;
+
+}
+
+h1 {
+
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 2rem;
+    color: #5c3d4e;
+    margin-bottom: 5px;
+
+}
+
+p {
+
+    text-align: center;
+    color: #c9a9a6;
+    margin: 4px;
+
+}
+
+
+/* ------ Board ------ */
+
+#boardContainer {
+
+    position: relative;
+    width: 750px;
+    margin: 25px auto;
+
+}
+
+#boardImage {
+
+    width: 750px;
+    display: block;
+
+}
+
+#boardSquares {
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 750px;
+    height: 100%;
+    display: flex;
+
+}
+
+.boardSquare {
+
+    flex: 1;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+
+}
+
+.boardSquare:hover {
+
+    outline: 2px solid gold;
+    outline-offset: -2px;
+}
+
+
+/* --- Game Information ---- */
+
+#gameInfo {
+
+    text-align: center;
+    margin: 18px auto;
+    font-size: .95rem;
+    color: #5c3d4e;
+
+}
+
+#gameInfo p {
+
+    margin: 3px;
+    color: #5c3d4e;
+
+}
+
+
+/* ---------------- Buttons ---------------- */
+
+#buttons {
+
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px auto;
+
+}
+
+button {
+
+    padding: 8px 18px;
+    font-family: 'Lato', sans-serif;
+    font-size: .8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    cursor: pointer;
+    border: 2px solid #5c3d4e;
+    border-radius: 25px;
+    background: white;
+    color: #5c3d4e;
+
+
+}
+
+button:hover {
+
+    background: #f2e8e4;
+
+}
+
+#submitBtn {
+
+    background: #5c3d4e;
+    color: white;
+
+}
+
+#submitBtn:hover {
+
+    background: #7a5568;
+
+}
+
+
+/* -- Rack ----- */
+
+#rackContainer {
+
+    position: relative;
+    width: 480px;
+    margin: 30px auto;
+
+}
+
+#rackImage {
+
+    width: 480px;
+    display: block;
+
+}
+
+#tileRack {
+
+    position: absolute;
+    top: 18%;
+    left: 8%;
+    width: 84%;
+    height: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+
+}
+
+
+/* ------ Tiles --- */
+
+.tile {
+
+    width: 42px;
+    height: auto;
+    cursor: grab;
+    transition: transform .15s;
+
+}
+
+
+
+
+
+/* -------Message -------*/
+
+#message {
+
+    min-height: 25px;
+    text-align: center;
+    color: #c0392b;
+    font-weight: bold;
+    margin: 12px;
+
+}

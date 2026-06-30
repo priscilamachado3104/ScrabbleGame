@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--
+File: index.html
+Priscila Machado, UMass Lowell Computer Science, priscila_machado@student.uml.edu
+Copyright (c) 2026 by Priscila Machado. All rights reserved.
+  Created: Jun, 29th, 2026. Hw5
+  Description: This page displays a one-row Scrabble game where the user can drag
+               letter tiles from the rack onto the board to create words. It uses
+               jQuery UI drag-and-drop to place tiles, calculates the score based
+               on the letter values and bonus squares, and keeps track of the
+               total score throughout the game.
+
+-->
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Scrabble Game</title>
+
+    <!-- jQuery UI -->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Scrabble</h1>
+    <p>COMP 4610 GUI I - Hw5 </p>
+
+    <div id="boardContainer">
+
+        <img src="graphics_data/Scrabble_Board_OneLine.png"
+             id="boardImage"
+             alt="Scrabble Board">
+
+        <div id="boardSquares"></div>
+
+    </div>
+
+    <div id="gameInfo">
+
+        <p>Current Word: <span id="currentWord">-</span></p>
+        <p>Word Score: <span id="wordScore">0</span></p>
+        <p>Total Score: <span id="totalScore">0</span></p>
+        <p>Words Played: <span id="wordsPlayed">0</span></p>
+        <p>Tiles Remaining: <span id="tilesLeft">100</span></p>
+
+    </div>
+
+    <div id="buttons">
+
+        <button id="submitBtn">Submit Word</button>
+        <button id="newTilesBtn">New Tiles</button>
+        <button id="resetBtn">Restart Game</button>
+
+    </div>
+    <div id="message"></div>
+    <div id="rackContainer">
+
+        <img src="graphics_data/scrabble-tile-holder-406774_640.png"
+             id="rackImage"
+             alt="Tile Rack">
+
+        <div id="tileRack"></div>
+
+    </div>
+
+<!-- jQuery -->
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- jQuery UI -->
+
+<script src="https://code.jquery.com/ui/1.14.1/jquery-ui.min.js"></script>
+
+<!-- Professor's tile data -->
+
+<script src="graphics_data/Scrabble_Pieces_AssociativeArray_Jesse.js"></script>
+
+
+<!-- Dictionary -->
+<script src="dictionary.js"></script>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+
+
+</body>
+</html>
